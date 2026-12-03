@@ -18,7 +18,7 @@ st.sidebar.markdown('<div class="custom-divider"></div>', unsafe_allow_html=True
 
 home_page= st.Page("public/home.py", title="Info o Fondu", icon=":material/home:", default=True)
 portfolio_page = st.Page("public/portfolio.py", title="Portfolio", icon=":material/finance_mode:")
-docs_page = st.Page("public/documents.py", title="Dokumenty", icon=":material/picture_as_pdf:")
+docs_page = st.Page("public/documents.py", title="Dokumenty a správa", icon=":material/picture_as_pdf:")
 
 pg = st.navigation(
     {

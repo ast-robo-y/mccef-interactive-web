@@ -1,44 +1,44 @@
 labels,parents,values,names,color,currency
-8TRA.DE,Industrials,2.66597381,Traton SE,2.66597381,EUR
-AAPL,Technology,0.47390537,Apple Inc.,0.47390537,USD
-ADBE,Technology,0.80848176,Adobe Inc.,0.80848176,USD
-AMD,Technology,2.945660187,"Advanced Micro Devices, Inc.",2.945660187,USD
-ASML.AS,Technology,3.53419416,ASML Holding N.V.,3.53419416,EUR
-BAC,Financial Services,1.39086088,Bank of America Corporation,1.39086088,USD
-BARC.L,Financial Services,3.301150961,Barclays PLC,3.301150961,GBp
-BAS.DE,Basic Materials,0.200561664,BASF SE,0.200561664,EUR
-BRK-B,Financial Services,1.084398515,Berkshire Hathaway Inc.,1.084398515,USD
-CSCO,Technology,0.910442814,"Cisco Systems, Inc.",0.910442814,USD
-CSG.AS,Industrials,1.642464105,CSG N.V.,1.642464105,EUR
-CSX,Industrials,0.608506417,CSX Corporation,0.608506417,USD
-DBK.DE,Financial Services,2.87567033,Deutsche Bank Aktiengesellschaft,2.87567033,EUR
-ETL.PA,Communication Services,4.08947406,Eutelsat Communications S.A.,4.08947406,EUR
-GS,Financial Services,2.802759902,"The Goldman Sachs Group, Inc.",2.802759902,USD
-HAG.DE,Industrials,2.313243903,Hensoldt AG,2.313243903,EUR
-HPQ,Technology,3.563766513,HP Inc.,3.563766513,USD
-IBKR,Financial Services,3.047685389,"Interactive Brokers Group, Inc.",3.047685389,USD
-IFX.DE,Technology,4.580452034,Infineon Technologies AG,4.580452034,EUR
-JNJ,Healthcare,2.827862251,Johnson & Johnson,2.827862251,USD
-JPM,Financial Services,1.047922081,JPMorgan Chase & Co.,1.047922081,USD
-MOS,Basic Materials,3.243406661,The Mosaic Company,3.243406661,USD
-MS,Financial Services,1.608867137,Morgan Stanley,1.608867137,USD
-MSFT,Technology,0.262450956,Microsoft Corporation,0.262450956,USD
-MTX.DE,Industrials,4.703899112,MTU Aero Engines AG,4.703899112,EUR
-NOK,Technology,4.309425851,Nokia Oyj,4.309425851,USD
-NTR,Basic Materials,1.213154952,Nutrien Ltd.,1.213154952,USD
-NVDA,Technology,3.727561786,NVIDIA Corporation,3.727561786,USD
-ORCL,Technology,2.127373884,Oracle Corporation,2.127373884,USD
-QCOM,Technology,1.813945782,QUALCOMM Incorporated,1.813945782,USD
-R3NK.DE,Industrials,4.599780861,RENK Group AG,4.599780861,EUR
-RHM.DE,Industrials,4.541145959,Rheinmetall AG,4.541145959,EUR
-SAF.PA,Industrials,4.325815957,Safran SA,4.325815957,EUR
-SAP.DE,Technology,5.129868818,SAP SE,5.129868818,EUR
-SCL.HA,Energy,1.844105613,Schlumberger Ltd,1.844105613,EUR
-SONY,Technology,0.90711529,Sony Group Corporation,0.90711529,USD
-TKA.DE,Industrials,1.162305924,thyssenkrupp AG,1.162305924,EUR
-TKCC.DE,Industrials,0.021503996,tk accelis Group AG & Co. KGaA,0.021503996,EUR
-TM,Consumer Cyclical,0.879434554,Toyota Motor Corporation,0.879434554,USD
-TSLA,Consumer Cyclical,0.102300034,"Tesla, Inc.",0.102300034,USD
-TTR1.DE,Industrials,2.666262432,technotrans SE,2.666262432,EUR
-VOW3.DE,Consumer Cyclical,2.655502872,Volkswagen AG,2.655502872,EUR
-WCH.DE,Basic Materials,1.439334464,Wacker Chemie AG,1.439334464,EUR
+8TRA.DE,Industrials,1.997693859,Traton SE,1.997693859,EUR
+AAPL,Technology,0.502392904,Apple Inc.,0.502392904,USD
+ADBE,Technology,0.826778662,Adobe Inc.,0.826778662,USD
+AMD,Technology,3.779206797,"Advanced Micro Devices, Inc.",3.779206797,USD
+ASML.AS,Technology,4.161457255,ASML Holding N.V.,4.161457255,EUR
+BAC,Financial Services,1.253072624,Bank of America Corporation,1.253072624,USD
+BARC.L,Financial Services,3.716105266,Barclays PLC,3.716105266,GBp
+BAS.DE,Basic Materials,0.222787853,BASF SE,0.222787853,EUR
+BRK-B,Financial Services,0.830119318,Berkshire Hathaway Inc.,0.830119318,USD
+CSCO,Technology,0.290836352,"Cisco Systems, Inc.",0.290836352,USD
+CSG.AS,Industrials,1.7436391,CSG N.V.,1.7436391,EUR
+CSX,Industrials,0.428935767,CSX Corporation,0.428935767,USD
+DBK.DE,Financial Services,3.218921301,Deutsche Bank Aktiengesellschaft,3.218921301,EUR
+ETL.PA,Communication Services,4.690029572,Eutelsat Communications S.A.,4.690029572,EUR
+GS,Financial Services,2.624009746,"The Goldman Sachs Group, Inc.",2.624009746,USD
+HAG.DE,Industrials,0.319782502,Hensoldt AG,0.319782502,EUR
+HPQ,Technology,3.926466527,HP Inc.,3.926466527,USD
+IBKR,Financial Services,2.891812387,"Interactive Brokers Group, Inc.",2.891812387,USD
+IFX.DE,Technology,5.566144645,Infineon Technologies AG,5.566144645,EUR
+JNJ,Healthcare,2.955195648,Johnson & Johnson,2.955195648,USD
+JPM,Financial Services,0.280437552,JPMorgan Chase & Co.,0.280437552,USD
+MOS,Basic Materials,3.517213066,The Mosaic Company,3.517213066,USD
+MS,Financial Services,1.302178344,Morgan Stanley,1.302178344,USD
+MSFT,Technology,0.635856135,Microsoft Corporation,0.635856135,USD
+MTX.DE,Industrials,5.341856141,MTU Aero Engines AG,5.341856141,EUR
+NOK,Technology,3.832016545,Nokia Oyj,3.832016545,USD
+NTR,Basic Materials,1.130123539,Nutrien Ltd.,1.130123539,USD
+NVDA,Technology,4.04949648,NVIDIA Corporation,4.04949648,USD
+ORCL,Technology,2.400690879,Oracle Corporation,2.400690879,USD
+QCOM,Technology,1.280193975,QUALCOMM Incorporated,1.280193975,USD
+R3NK.DE,Industrials,4.629016168,RENK Group AG,4.629016168,EUR
+RHM.DE,Industrials,4.750328435,Rheinmetall AG,4.750328435,EUR
+SAF.PA,Industrials,4.230053329,Safran SA,4.230053329,EUR
+SAP.DE,Technology,5.431979464,SAP SE,5.431979464,EUR
+SCL.HA,Energy,1.6653823,Schlumberger Ltd,1.6653823,EUR
+SONY,Technology,0.917185942,Sony Group Corporation,0.917185942,USD
+TKA.DE,Industrials,0.548522599,thyssenkrupp AG,0.548522599,EUR
+TKCC.DE,Industrials,0.025675225,tk accelis Group AG & Co. KGaA,0.025675225,EUR
+TM,Consumer Cyclical,0.941462884,Toyota Motor Corporation,0.941462884,USD
+TSLA,Consumer Cyclical,0.124077261,"Tesla, Inc.",0.124077261,USD
+TTR1.DE,Industrials,2.601716821,technotrans SE,2.601716821,EUR
+VOW3.DE,Consumer Cyclical,2.76787294,Volkswagen AG,2.76787294,EUR
+WCH.DE,Basic Materials,1.651275889,Wacker Chemie AG,1.651275889,EUR
